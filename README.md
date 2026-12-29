@@ -122,3 +122,28 @@ Hi, I'm **Raees Hammad** from **Pakistan** 🇵🇰. I work at the intersection 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer)
 
 </div>
+
+
+## 📱 Social Media
+
+<div align="center">
+
+[![YouTube](https://img.shields.io/badge/YouTube-AI%20Tool%20True%20X--Ray%20Bill-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/results?search_query=AI+Tool+True+X-Ray+Bill)
+[![Instagram](https://img.shields.io/badge/Instagram-raeeshammadhanvi-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/raeeshammadhanvi)
+[![TikTok](https://img.shields.io/badge/TikTok-theqbuilder-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@theqbuilder)
+[![Facebook](https://img.shields.io/badge/Facebook-Pages-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/search/pages?q=Raees%20Hammad)
+[![Blogger](https://img.shields.io/badge/Blogger-AI%20News%20Daily%20Updates-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://ainewsdailyupdates.blogspot.com)
+[![GitHub](https://img.shields.io/badge/GitHub-raeesjan2012--max-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raeesjan2012-max)
+
+</div>
+
+| Platform | Account | What I Post |
+| --- | --- | --- |
+| ▶️ **YouTube** | [AI Tool True X-Ray Bill](https://www.youtube.com/results?search_query=AI+Tool+True+X-Ray+Bill) | AI tools, tech videos & content |
+| 📸 **Instagram** | [@raeeshammadhanvi](https://www.instagram.com/raeeshammadhanvi) | Photos, reels & updates |
+| 🎵 **TikTok** | [@theqbuilder](https://www.tiktok.com/@theqbuilder) | Short videos & tech content |
+| 👍 **Facebook** | [Facebook Pages](https://www.facebook.com/search/pages?q=Raees%20Hammad) | Pages, posts & community updates |
+| 📰 **Blog** | [AI News Daily Updates](https://ainewsdailyupdates.blogspot.com) | Daily AI news & articles |
+| 💻 **GitHub** | [@raeesjan2012-max](https://github.com/raeesjan2012-max) | Code, projects & automation |
+
+**Follow me everywhere for AI tools, tech content, solar updates, and new projects!** 🚀
